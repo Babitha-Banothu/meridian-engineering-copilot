@@ -57,6 +57,18 @@ flowchart TD
     DB --> DENSE
 ```
 
+## Application Screenshots
+
+Add screenshots of the actual application here to demonstrate the user experience.
+
+| Login Interface | Copilot Workspace |
+|---|---|
+| Add login screenshot | Add workspace screenshot |
+
+| Answer with Citations | Documents View |
+|---|---|
+| Add answer screenshot | Add documents screenshot |
+
 ## Tech Stack
 
 | Area | Technology |
