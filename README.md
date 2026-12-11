@@ -35,6 +35,25 @@ Meridian Engineering Copilot helps engineering teams retrieve answers from techn
 - Settings for retrieval count, history saving, and response metrics
 - Responsive dark theme with orange accents
 
+## Application Screenshots
+
+### 1. Copilot Dashboard
+![Meridian Dashboard](screenshots/01-dashboard.png)
+
+### 2. Authentication
+![Meridian Login](screenshots/02-login.png)
+
+### 3. AI Answer Generation and Source Citations
+![AI Answer and Citations](screenshots/03-ai-answer.png)
+
+### 4. Question History
+![Question History](screenshots/04-history.png)
+
+### 5. Engineering Documents
+![Documents View](screenshots/05-documents.png)
+
+### 6. Application Settings
+![Settings](screenshots/06-settings.png)
 ## Architecture
 
 ```mermaid
